@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>HQ Dopamine</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
@@ -40,53 +41,61 @@
     <section>
         <h2>Projects</h2>
 
-        <article>
-            <h3>House Price Predictor</h3>
+        <div class="projects">
+            <article>
+                <h3>House Price Predictor</h3>
 
-            <p>
-                Built a linear regression model from scratch using Python, NumPy,
-                and Matplotlib. Implemented gradient descent and tuned the
-                learning rate to solve gradient divergence during training.
-            </p>
-        </article>
+                <p>
+                    Built a linear regression model from scratch using Python, NumPy,
+                    and Matplotlib. Implemented gradient descent and tuned the
+                    learning rate to solve gradient divergence during training.
+                </p>
+            </article>
 
-        <article>
-            <h3>TeacherFlow-AI</h3>
+            <article>
+                <h3>TeacherFlow-AI</h3>
 
-            <p>
-                An AI-powered edtech platform that helps teachers identify
-                student weaknesses and provides students with insights into
-                their own weak areas. Built teacher and student dashboards with
-                dynamic data and deployed the project on Vercel.
-            </p>
-        </article>
+                <p>
+                    An AI-powered edtech platform that helps teachers identify
+                    student weaknesses and provides students with insights into
+                    their own weak areas. Built teacher and student dashboards with
+                    dynamic data and deployed the project on Vercel.
+                </p>
+            </article>
 
-        <article>
-            <h3>100 Days of Python</h3>
+            <article>
+                <h3>100 Days of Python</h3>
 
-            <p>
-                An ongoing project following Angela Yu's 100 Days of Code,
-                building a new Python project every study day, including games,
-                simulators, and automation projects.
-            </p>
-        </article>
+                <p>
+                    An ongoing project following Angela Yu's 100 Days of Code,
+                    building a new Python project every study day, including games,
+                    simulators, and automation projects.
+                </p>
+            </article>
+        </div>
     </section>
 
     <section>
         <h2>Contact</h2>
 
-        <form>
-            <label for="name">Name</label>
-            <input type="text" id="name" name="name">
+            <form>
+                <div class="field">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name">
+                </div>
 
-            <label for="email">Email</label>
-            <input type="email" id="email" name="email">
+                <div class="field">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email">
+                </div>
 
-            <label for="message">Message</label>
-            <textarea id="message" name="message"></textarea>
+                <div class="field">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="4"></textarea>
+                </div>
 
-            <button type="submit">Submit</button>
-        </form>
+                    <button type="submit">Submit</button>
+            </form>
     </section>
 </main>
 
