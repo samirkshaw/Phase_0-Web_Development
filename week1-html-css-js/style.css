@@ -10,16 +10,16 @@ body {
 }
 
 header {
-    background-color: #1f3a5f;
+    background-color: #188578;
 }
 
 nav {
     display: flex;
     justify-content: space-between;
-    gap: 20px;
+    gap: 15px;
     padding: 20px;
-    margin: 10px;
-    background-color: #1f3a5f;
+    margin: 0px;
+    background-color: #188578;
 }
 
 a {
@@ -51,7 +51,8 @@ header h1 {
 }
 
 .projects {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
     gap: 10px;
 }
 
@@ -82,4 +83,15 @@ header h1 {
     padding: 10px;
     max-width: 500px;
     resize: vertical;
+}
+@media (max-width: 768px) {
+    .projects {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    nav {
+        flex-direction: column;
+    }
 }
